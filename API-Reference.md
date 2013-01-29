@@ -2,10 +2,6 @@
 
 The one and only public documentation of Vine.app 1.0.3
 
-## Popular timeline
-
-    https://vines.s3.amazonaws.com/static/popular.json
-
 ## Common headers
 
     user-agent: com.vine.iphone/1.0.3 (unknown, iPhone OS 6.1.0, iPhone, Scale/2.000000)
@@ -42,6 +38,72 @@ The one and only public documentation of Vine.app 1.0.3
 ### Response
 
     {"code": "", "data": {}, "success": true, "error": ""}
+
+## Get Popular
+
+    GET https://api.vineapp.com/timelines/popular
+
+### Response
+
+    {
+        "count": 1,
+        "records": [
+            {
+                "avatarUrl": "http://vines.s3.amazonaws.com/avatars/FC220C82-1370-4340-887C-01254FBAFB7D-4274-000002E4D4C0B0D4.jpg",
+                "comments": {
+                    "count": 1,
+                    "nextPage": null,
+                    "previousPage": null,
+                    "records": [
+                        {
+                            "avatarUrl": "https://vines.s3.amazonaws.com/avatars/D6360E08-0BF5-4750-A883-9F9F09F91E06-25016-0000191A7355BDF7.jpg",
+                            "comment": "When pizza's on a bagel you can eat pizza anytime!",
+                            "commentId": 898291497017937920,
+                            "created": "2013-01-02T16:19:56.000000",
+                            "location": "Brooklyn, NY",
+                            "userId": 110,
+                            "username": "Kristian Bauer"
+                        }
+                    ],
+                    "size": 10
+                },
+                "created": "2013-01-02T16:12:23.000000",
+                "description": "Pizza??? For breakfast?!?!",
+                "foursquareVenueId": null,
+                "latitude": 40.70322799682617,
+                "liked": false,
+                "likes": {
+                    "count": 1,
+                    "nextPage": null,
+                    "previousPage": null,
+                    "records": [
+                        {
+                            "avatarUrl": "https://vines.s3.amazonaws.com/avatars/1194B685-5366-40A9-B36A-A3403AA35716-2999-000000D804A9A9AA.jpg",
+                            "created": "2013-01-02T16:26:28.000000",
+                            "likeId": 898293141113806848,
+                            "location": "NYC",
+                            "userId": 5,
+                            "username": "Dom Hofmann"
+                        }
+                    ],
+                    "size": 10
+                },
+                "location": "NY USA",
+                "longitude": -73.94598388671875,
+                "postId": 898289598352990208,
+                "postToFacebook": 0,
+                "postToTwitter": 0,
+                "promoted": 0,
+                "tags": null,
+                "thumbnailUrl": "http://vines.s3.amazonaws.com/thumbs/04DAF1DE-189D-4A14-829B-84932099763E-3016-000001F8531FB4AA_0.9.1.mp4.jpg",
+                "userId": 108,
+                "username": "Bobby McKenna",
+                "videoLowURL": null,
+                "videoUrl": "http://vines.s3.amazonaws.com/videos/04DAF1DE-189D-4A14-829B-84932099763E-3016-000001F8531FB4AA_0.9.1.mp4"
+            }
+        ],
+        "size": 1
+    }
 
 ## Get Tag
 
