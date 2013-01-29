@@ -2,6 +2,10 @@
 
 The one and only public documentation of Vine.app 1.0.3
 
+## Popular timeline
+
+    https://vines.s3.amazonaws.com/static/popular.json
+
 ## Common headers
 
     user-agent: com.vine.iphone/1.0.3 (unknown, iPhone OS 6.1.0, iPhone, Scale/2.000000)
