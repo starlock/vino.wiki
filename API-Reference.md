@@ -105,6 +105,56 @@ The one and only public documentation of Vine.app 1.0.3
         "size": 1
     }
 
+## Get User Data
+
+    GET https://api.vineapp.com/users/me
+    GET https://api.vineapp.com/users/profiles/<userid>
+
+### Response
+
+    {
+        "code": "",
+        "data": {
+            "username": "Bill",
+            "following": 0,
+            "followerCount": 1,
+            "verified": 0,
+            "description": "Vine.app example account",
+            "avatarUrl": "https://vines.s3.amazonaws.com/avatars/123456789.jpg",
+            "twitterId": 123456789,
+            "userId": 123456789,
+            "twitterConnected": 1,
+            "likeCount": 0,
+            "facebookConnected": 0,
+            "postCount": 0,
+            "phoneNumber": null,
+            "location": "Paris, France",
+            "followingCount": 0,
+            "email": "xxx@example.com"
+        },
+        "success": true,
+        "error": ""
+    }
+
+## Get User Timeline
+
+    GET https://api.vineapp.com/timelines/users/<userid>
+
+### Response
+
+    {
+        "code": "",
+        "data": {
+            "count": 0,
+            "records": [],
+            "nextPage": null,
+            "previousPage": null,
+            "size": 20
+        },
+        "success": true,
+        "error": ""
+    }
+
 ## Get Tag
 
     GET https://api.vineapp.com/timelines/tags/<tag>
