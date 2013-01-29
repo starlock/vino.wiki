@@ -15,7 +15,6 @@ The one and only public documentation of Vine.app 1.0.3
 ### Post data
 
     username=xxx@example.com
-    deviceToken=xxx
     password=xxx
 
 ### Response
@@ -25,7 +24,7 @@ The one and only public documentation of Vine.app 1.0.3
         "data": {
             "username": "Bill",
             "userId": xxx,
-            "key": "xxx-0cdcbc55-685b-453a-a421-1b66e1d54d6a"
+            "key": "<userid>-1231ed86-80a0-4f07-9389-b03199690f73"
         },
         "success": true,
         "error": ""
