@@ -212,6 +212,25 @@ The one and only public documentation of Vine.app 1.0.3
         "error": ""
     }
 
+## Get Single Post
+
+    GET https://api.vineapp.com/timelines/posts/<postid>
+
+### Response
+
+    {
+        "code": "",
+        "data": {
+            "count": 0,
+            "records": [],
+            "nextPage": null,
+            "previousPage": null,
+            "size": 20
+        },
+        "success": true,
+        "error": ""
+    }
+
 ## Get Notifications
 
     GET https://api.vineapp.com/users/<userid>/pendingNotificationsCount
