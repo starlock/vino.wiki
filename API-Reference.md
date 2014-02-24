@@ -277,10 +277,21 @@ The one and only public documentation of Vine.app 1.0.3
 ### Response
 
     {
-         "code": "", 
+        "code": "", 
         "data": {
              "likeId": 1049855993191763968
          }, 
+        "error": "", 
+        "success": true
+    }
+
+## Follow user
+    POST https://api.vineapp.com/users/906264212790190080/followers
+(be sure it include the session-id header)
+### Response
+    {
+        "code": "", 
+        "data": {}, 
         "error": "", 
         "success": true
     }
