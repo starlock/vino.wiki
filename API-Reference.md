@@ -270,3 +270,17 @@ The one and only public documentation of Vine.app 1.0.3
         "success": true,
         "error": ""
     }
+
+## Like post
+    POST https://api.vineapp.com/posts/1046181520647561216/likes
+(be sure to include session-id header)
+### Response
+
+    {
+         "code": "", 
+        "data": {
+             "likeId": 1049855993191763968
+         }, 
+        "error": "", 
+        "success": true
+    }
