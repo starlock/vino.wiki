@@ -157,7 +157,9 @@ The one and only public documentation of Vine.app 1.0.3
 ## Get Tag
 
     GET https://api.vineapp.com/timelines/tags/<tag>
-
+### Parameter 
+    page=page-id
+    GET https://api.vineapp.com/timelines/tags/<tag>?page=page-id
 ### Response
 
     {
