@@ -216,7 +216,7 @@ The one and only public documentation of Vine.app 1.0.3
 
 ## Get Single Post
 
-    GET https://api.vineapp.com/timelines/posts/<postid>
+    GET https://api.vineapp.com/timelines/posts/s/<postid>
 
 ### Response
 
