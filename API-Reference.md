@@ -104,6 +104,40 @@ The one and only public documentation of Vine.app 1.0.3
         "size": 1
     }
 
+## User Search
+    GET https://api.vineapp.com/users/search/<username>
+
+### Response
+{
+  "code":"",
+  "data":{
+    "count":1,
+    "anchorStr":"0",
+    "records":[
+      {
+        "username":"username",
+        "verified":0,
+        "vanityUrls":[
+
+        ],
+        "avatarUrl":"http://v.cdn.vine.co/v/avatars/xxx",
+        "userId":1234567890,
+        "profileBackground":"0x33ccbf",
+        "user":{
+          "private":0
+        },
+        "location":"www.username.com"
+      }
+    ],
+    "previousPage":null,
+    "anchor":0,
+    "nextPage":null,
+    "size":20
+  },
+  "success":true,
+  "error":""
+}
+
 ## Get User Data
 
     GET https://api.vineapp.com/users/me
